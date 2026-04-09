@@ -6,7 +6,7 @@
 body {
 
     /** Muda a cor do fundo da página **/
-    background-color: #ffe18c;
+    background-color: #e8a93d;
 
     /** Muda a fonte do corpo da página e de todos os elementos
     em seu interior para Candara, Helvetica (se Candara não
@@ -265,10 +265,6 @@ normal e já visitados **/
 #menuAtual:link,
 #menuAtual:visited {
 
-    /** Utilizamos o item abaixo para deixar o texto em letra
-    maiúscula **/
-    text-transform: uppercase;
-
     /** Deixa a fonte em negrito **/
     font-weight: bold;
 }
@@ -524,3 +520,11 @@ principal do site **/
     /** Remove o underline do link **/
     text-decoration: none;
 }
+.corposobre{
+
+
+
+}
+
+
+
