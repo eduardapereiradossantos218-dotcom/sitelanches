@@ -520,11 +520,16 @@ principal do site **/
     /** Remove o underline do link **/
     text-decoration: none;
 }
-.corposobre{
 
+.backMenu{
+    background-color: rgb(122, 151, 175);
+    justify-content: center;
+    width: 50%;
+    height: 100%;
+}   
 
+#mainSobre{
+display: flex;
+justify-content: center;
 
 }
-
-
-
