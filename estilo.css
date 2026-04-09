@@ -294,7 +294,7 @@ principal do site **/
     height: 200px;
 
     /** Configura uma imagem de fundo da promoção **/
-    background-image: url('images/promocao.jpg');
+    background-image: url('images/nuggets.jpg');
 }
 
 /** Seleciona o header principal da promoção (id "promocaoH1") **/
@@ -522,7 +522,7 @@ principal do site **/
 }
 
 .backMenu{
-    background-color: rgb(122, 151, 175);
+    background-color: #f7d47b;
     justify-content: center;
     width: 50%;
     height: 100%;
@@ -531,5 +531,7 @@ principal do site **/
 #mainSobre{
 display: flex;
 justify-content: center;
+height: 100vh;
 
 }
+
