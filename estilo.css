@@ -583,3 +583,39 @@ button:hover {
     margin-top: 20px;
     font-size: 14px;
 }
+
+/* Sobre nós */
+#sobre {
+    background-color: #e0a13b;
+    padding: 50px 20px;
+}
+
+.sobre-container {
+    background-color: #ffffff;
+    max-width: 900px;
+    margin: auto;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.2);
+}
+
+.sobre-container h1 {
+    color: #e60023;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.sobre-container p {
+    font-size: 18px;
+    color: #333;
+    line-height: 1.6;
+    text-align: justify;
+}
+
+.sobre-container strong {
+    color: #e60023;
+}
+
+
+
+
